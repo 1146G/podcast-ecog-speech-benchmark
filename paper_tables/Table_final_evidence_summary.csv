@@ -1,0 +1,16 @@
+evidence_id,analysis_family,comparison,effect_size,positive_subjects,n_subjects,raw_p,fdr_p,evidence_role,recommended_location,interpretation
+E01,baseline,GPT-2 vs Acoustic,0.0233606142089879,9,9,0.0001411248026359,0.0006067730404134,primary,main_text,GPT-2 is a stable stronger semantic baseline than acoustic features.
+E02,baseline,CLAP1.0 vs Acoustic,0.0157511600829119,8,9,0.0002022576801378,0.0006067730404134,control,supplementary,CLAP1.0 captures more ECoG variance than handcrafted acoustic features.
+E03,fusion,GPT-2+CLAP1.0 vs GPT-2,0.0035503976919151,8,9,0.0079335586796894,0.009539564375094857,primary,main_text,Aligned CLAP1.0 provides a modest subject-consistent increment over GPT-2.
+E04,acoustic_control,GPT-2+Acoustic+CLAP1.0 vs GPT-2+Acoustic,0.0032319668828816,8,9,0.0067977612713641,0.009269674460951045,primary,main_text,CLAP1.0 retains incremental value after acoustic control.
+E05,dimension_control,CLAP1.0 fusion vs Random512,0.0058947688854571,8,9,0.0089035934167552,0.009539564375094857,control,supplementary,Random added dimensions do not reproduce aligned CLAP fusion.
+E06,alignment_control,CLAP1.0 fusion vs ShuffledCLAP1.0,0.0056916604390214,8,9,0.0001872647484966,0.0006067730404134,primary,main_figure,Destroying word-audio alignment removes the CLAP fusion advantage.
+E07,temporal_alignment,Shift 0 aligned CLAP effect,0.003587459112050744,8,9,0.008309321609389391,0.009539564375094857,mechanism,main_figure,Aligned CLAP produces a positive increment over GPT-2.
+E08,temporal_alignment,Aligned shift 0 vs mean shifts +/-10 and +/-20,0.00551649881787547,8,9,0.0026733158604603877,0.0044555264341006465,mechanism_control,main_figure,Far temporal misalignment markedly reduces the CLAP contribution.
+E09,speech_encoder_control,GPT-2+Wav2Vec2 vs GPT-2,0.00048291655488647196,6,9,0.6530063242560276,0.6530063242560276,negative_control,supplementary,Generic speech features do not provide a reliable GPT-2 increment.
+E10,speech_encoder_control,GPT-2+CLAP1.0 vs GPT-2+Wav2Vec2,0.0030674811370286544,9,9,0.0004838193639282903,0.0010367557798463365,representation_control,main_text,Audio-text aligned CLAP fusion exceeds the generic speech-encoder fusion.
+E11,normalized_high_error,Normalized high-error raw,0.0040733605075838,9,9,0.0001999600079984,0.0006067730404134,mechanism,supplementary,CLAP preferentially benefits GPT-2 high-error words after normalization.
+E12,normalized_high_error,Normalized high-error relative,0.0015526391803799,9,9,0.0005998800239952,0.001124775044991,mechanism,supplementary,CLAP preferentially benefits GPT-2 high-error words after normalization.
+E13,normalized_high_error,Normalized high-error subject_z,0.2202170155077162,9,9,0.0001999600079984,0.0006067730404134,mechanism,main_text,CLAP preferentially benefits GPT-2 high-error words after normalization.
+E14,high_error_timing,Strongest high-error temporal window (0.8_1.0s),0.0335979605496551,9,9,0.0037996200379962,0.0056994300569943,mechanism_timing,main_text,Timing analysis localizes the high-error mechanism when it survives FDR.
+E15,high_error_speech_control,CLAP vs Wav2Vec2 high-error benefit,0.007501590085806423,9,9,0.000390035254893958,0.000975088137234895,mechanism_control,main_text,CLAP high-error benefit exceeds the generic speech-encoder benefit if FDR-supported.

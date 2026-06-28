@@ -1,0 +1,10 @@
+# Copy this file to paths.yaml for local reproduction.
+# Do not commit local paths or credentials.
+
+dataset_root: "<path_to_podcast_ecog_dataset>"
+official_code_root: "<optional_path_to_official_code>"
+output_root: "./outputs"
+
+# Optional local cache directories. Keep large generated features outside git.
+feature_cache_root: "./features"
+model_cache_root: "./models"

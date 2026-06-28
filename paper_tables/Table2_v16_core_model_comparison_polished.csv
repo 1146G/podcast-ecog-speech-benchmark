@@ -1,0 +1,9 @@
+﻿Model,Family,Mean r,Delta vs GPT-2,Positive subjects,p value
+GPT-2,transcript text,0.0338,0.0000,,
+WavLM,speech-only,0.0365,0.0027,,
+GPT-2+WavLM,text + speech-only,0.0420,0.0082,8/9,p = 0.0083
+GPT-2+CLAP1.0,text + audio-text,0.0373,0.0036,,
+GPT-2+fused CLAP,text + audio-text,0.0368,0.0030,8/9,p = 0.0179
+Wav2Vec2,speech-only,0.0195,-0.0143,,
+Acoustic,low-level audio,0.0104,-0.0234,,
+CLIP-text,multimodal text,-0.0007,-0.0345,,

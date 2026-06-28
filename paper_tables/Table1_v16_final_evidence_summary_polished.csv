@@ -1,0 +1,9 @@
+﻿Evidence,Comparison,Effect size,Positive subjects,p value,Role,Safe interpretation
+wavlm_main_fusion,GPT-2+WavLM vs GPT-2,0.0082,8/9,FDR p = 0.0083,Main Results,WavLM-large provided the strongest tested residual gain beyond GPT-2.
+wavlm_temporal_shift,Shift 0 WavLM alignment control,0.0080,8/9,p = 0.0080,Main Results control,WavLM gain depended on local word-audio alignment.
+wavlm_acoustic_control,GPT-2+Acoustic+WavLM vs GPT-2+Acoustic,0.0076,8/9,FDR p = 0.0133,Main Results control,WavLM contributed information beyond low-level acoustic features.
+wavlm_responsive_electrodes,Top 10% GPT-2-responsive electrodes,0.0525,9/9,p = 0.0022,Main or Supplementary figure panel,Responsive-electrode summaries explain why all-electrode means are conservative.
+wavlm_high_error_profile,High-minus-low GPT-2-error temporal profile,0.0507,9/9,p = 0.0051,Supplementary / cautious mechanism paragraph,WavLM benefit was larger for GPT-2 high-error than low-error responses.
+GPT-2+CLAP1.0,GPT-2+CLAP1.0 vs GPT-2,0.0036,,,Secondary audio-text evidence,CLAP1.0 showed smaller complementary evidence.
+GPT-2+fused CLAP,GPT-2+fused CLAP vs GPT-2,0.0030,8/9,FDR p = 0.0179,Secondary audio-text evidence,Fused CLAP showed smaller but reliable complementarity.
+llama31_layer4_wavlm,Llama3.1 layer4 + WavLM vs Llama3.1 layer4,0.0103,8/9,p = 0.0031,Supplementary only; main text at most one sentence,WavLM also provided residual gain beyond an alternative Llama3.1 layer-4 transcript representation.

@@ -1,0 +1,6 @@
+model,group_mean_r,group_sem,role,interpretation
+Llama4,0.025813192163500434,0.004504215439590611,alternative transcript representation,Contemporary decoder-LM layer4 representation; not a stronger text baseline than GPT-2 here.
+WavLM,0.036511183310628054,0.006251464635330747,speech/audio representation,Strong speech representation using existing WavLM-large features.
+Llama4+WavLM,0.03610261134634942,0.005902888656110349,supplementary fusion check,Tests whether WavLM complementarity extends beyond GPT-2 to an alternative transcript feature.
+GPT2,0.03378073711483988,0.005840268038854257,v16 text baseline,Primary text-only baseline used in the v16 mainline.
+GPT2+WavLM,0.04196719053906719,0.006906433557399956,v16 main fusion model,Primary v16 fusion result; not replaced by this supplementary check.

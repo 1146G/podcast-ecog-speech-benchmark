@@ -1,0 +1,5 @@
+comparison,mean_delta,positive_subjects,n_subjects,signflip_p,interpretation
+Llama4+WavLM_minus_Llama4,0.010289419182848989,8,9,0.0030996900309969004,WavLM residual gain beyond the alternative Llama3.1 layer4 transcript representation
+GPT2+WavLM_minus_GPT2,0.008186453424227315,8,9,0.0030996900309969004,Reference v16 mainline WavLM gain over GPT-2
+Llama4_minus_GPT2,-0.00796754495133944,0,9,1.0,Boundary condition: Llama3.1 layer4 does not replace GPT-2 if negative
+Llama4+WavLM_minus_GPT2+WavLM,-0.0058645791927177645,0,9,1.0,Direct comparison of alternative fusion with the v16 GPT-2+WavLM mainline

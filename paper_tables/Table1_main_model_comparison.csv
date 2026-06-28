@@ -1,0 +1,13 @@
+model,group_mean_r,delta_over_gpt2,positive_subject_count,key_p_value,interpretation
+Acoustic,0.0104201229058518,-0.023360614208988002,,,Single acoustic baseline; weakest among core semantic models.
+GPT-2 mean,0.0337807371148398,0.0,,,Strongest single text model; primary text baseline.
+GPT-2 last,0.0330661880648201,-0.0007145490500197055,,,"Token pooling control, close to GPT-2 mean."
+CLIP-text,-0.0007433561267684,-0.034524093241608204,,,Negative multimodal-text control; does not approach GPT-2.
+CLAP-audio context1.0,0.0261712829887638,-0.007609454126076002,,,Best CLAP single-model context.
+CLAP-audio context2.0,0.0171338530700778,-0.016646884044762004,,,Original CLAP audio context.
+CLAP-audio context4.0,0.0114983991320418,-0.022282337982798002,,,Longer context control; weaker than 1.0 s.
+GPT-2 + CLAP1.0,0.037331134806755,0.0035503976919151956,,,Best fusion tested; modestly above GPT-2.
+GPT-2 + CLAP2.0,0.0348498841709483,0.0010691470561084992,,,Earlier fusion result; positive but weaker than context1.0.
+GPT-2 + Acoustic,,,,,Acoustic-control fusion baseline.
+GPT-2 + Acoustic + CLAP1.0,0.0381622998971103,0.004381562782270497,,,"CLAP contribution after acoustic control, context1.0."
+GPT-2 + Acoustic + CLAP2.0,0.035720712861415,0.001939975746575194,,,"CLAP contribution after acoustic control, context2.0."
